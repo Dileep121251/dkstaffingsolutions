@@ -1,0 +1,70 @@
+:root {
+  /* Core Colors */
+  --dk-primary: #04142F;
+  --dk-primary-light: #071C3D;
+  --dk-secondary: #0B244A;
+  --dk-surface: #102B55;
+  --dk-surface-light: #173663;
+
+  /* Brand Accent */
+  --dk-blue: #FC6012;
+  --dk-blue-light: #FF7A2F;
+  --dk-blue-dark: #D84B08;
+  --dk-cyan: #143F75;
+  --dk-cyan-light: #FC6012;
+
+  /* Gradients */
+  --dk-gradient-primary: linear-gradient(135deg, #FC6012 0%, #E94F0B 48%, #143F75 100%);
+  --dk-gradient-hero: linear-gradient(135deg, #020C1D 0%, #061B3A 48%, #0B244A 100%);
+  --dk-gradient-card: linear-gradient(145deg, rgba(252,96,18,0.08) 0%, rgba(20,63,117,0.04) 100%);
+  --dk-gradient-text: linear-gradient(90deg, #FF8A45, #FC6012 42%, #FFB087 100%);
+
+  /* Glow Effects */
+  --dk-glow-blue: 0 0 40px rgba(252, 96, 18, 0.34);
+  --dk-glow-cyan: 0 0 40px rgba(20, 63, 117, 0.42);
+  --dk-glow-sm: 0 0 15px rgba(252, 96, 18, 0.28);
+
+  /* Text */
+  --dk-text-primary: #ffffff;
+  --dk-text-secondary: rgba(255, 255, 255, 0.75);
+  --dk-text-muted: rgba(255, 255, 255, 0.45);
+  --dk-text-dark: #04142F;
+
+  /* Glass */
+  --dk-glass-bg: rgba(255, 255, 255, 0.04);
+  --dk-glass-bg-hover: rgba(255, 255, 255, 0.08);
+  --dk-glass-border: rgba(255, 255, 255, 0.1);
+  --dk-glass-border-hover: rgba(252, 96, 18, 0.5);
+
+  /* Shadows */
+  --dk-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --dk-shadow-md: 0 8px 24px rgba(0, 0, 0, 0.4);
+  --dk-shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.5);
+  --dk-shadow-blue: 0 8px 32px rgba(252, 96, 18, 0.28);
+
+  /* Spacing */
+  --dk-section-py: 100px;
+  --dk-section-py-sm: 60px;
+
+  /* Border Radius */
+  --dk-radius-sm: 8px;
+  --dk-radius-md: 16px;
+  --dk-radius-lg: 24px;
+  --dk-radius-xl: 32px;
+  --dk-radius-full: 9999px;
+
+  /* Typography */
+  --dk-font-primary: 'Inter', sans-serif;
+  --dk-font-display: 'Space Grotesk', sans-serif;
+
+  /* Transitions */
+  --dk-transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --dk-transition-slow: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  --dk-transition-fast: all 0.15s ease;
+
+  /* Z-Index */
+  --dk-z-navbar: 1000;
+  --dk-z-splash: 9999;
+  --dk-z-modal: 1050;
+  --dk-z-dropdown: 1010;
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700" role="img" aria-label="Global Job Search">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B2A54"/><stop offset="1" stop-color="#FC6012"/></linearGradient></defs>
+<rect width="1200" height="700" rx="42" fill="#04142F"/>
+<circle cx="1050" cy="80" r="280" fill="url(#bg)" opacity=".28"/><circle cx="120" cy="690" r="330" fill="url(#bg)" opacity=".2"/>
+<g transform="translate(150 40)" fill="url(#bg)" opacity=".96"><circle cx="450" cy="325" r="190"/><path d="M260 325h380M450 135c-95 90-95 290 0 380M450 135c95 90 95 290 0 380M300 220h300M300 430h300" fill="none" stroke="#fff" stroke-width="14" opacity=".9"/></g>
+<text x="70" y="580" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#fff">Global Job Search</text>
+<text x="72" y="635" font-family="Arial, sans-serif" font-size="28" fill="rgba(255,255,255,.72)">USA, UK, and India market readiness</text>
+</svg>
