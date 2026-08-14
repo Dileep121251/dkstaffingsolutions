@@ -103,14 +103,11 @@ export default function ApplyNow() {
                 onSubmit={(event) => handleFormSubmission(event, 'application')}
               >
                 <input type="hidden" name="_subject" value="New Apply Now Submission — DK IT Staffing" />
-<<<<<<< HEAD
                 <input type="hidden" name="_replyto" value="" />
-=======
->>>>>>> e051d3d13ea73e5082b424ad6eaf28a089795608
                 <input type="hidden" name="_template" value="table" />
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_next" value={getThankYouUrl('application')} />
-                  <input type="text" name="_honey" className="form-honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
+                <input type="text" name="_honey" className="form-honeypot" tabIndex={-1} autoComplete="off" aria-hidden="true" />
                 <input type="hidden" name="_autoresponse" value="Thank you for applying to DK IT Staffing Solutions! We have received your application and our team will review your profile within 1-2 business days. We will reach out to schedule your initial consultation." />
 
                 {/* Personal Information */}
