@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { RouterProvider } from 'react-router-dom';
 import AOS from 'aos';
+import { Analytics } from '@vercel/analytics/react';
 import { router } from './routes';
 import SplashScreen from './components/splash/SplashScreen';
 
@@ -20,6 +21,7 @@ function App() {
     <>
       {showSplash && <SplashScreen onComplete={() => setShowSplash(false)} />}
       {!showSplash && <RouterProvider router={router} />}
+      <Analytics />
     </>
   );
 }
