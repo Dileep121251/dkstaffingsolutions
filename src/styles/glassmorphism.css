@@ -1,0 +1,100 @@
+/* Glassmorphism Utilities */
+.glass {
+  background: var(--dk-glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--dk-glass-border);
+  border-radius: var(--dk-radius-md);
+}
+
+.glass-sm {
+  background: var(--dk-glass-bg);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid var(--dk-glass-border);
+  border-radius: var(--dk-radius-sm);
+}
+
+.glass-strong {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: var(--dk-radius-lg);
+}
+
+.glass-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--dk-radius-lg);
+  transition: var(--dk-transition);
+}
+
+.glass-card:hover {
+  background: linear-gradient(145deg, rgba(252,96,18,0.12) 0%, rgba(20,63,117,0.06) 100%);
+  border-color: rgba(252, 96, 18, 0.4);
+  transform: translateY(-4px);
+  box-shadow: var(--dk-shadow-blue);
+}
+
+.glass-navbar {
+  background: rgba(4, 20, 47, 0.85);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  color: var(--dk-text-primary) !important;
+  backdrop-filter: blur(10px);
+  border-radius: var(--dk-radius-sm) !important;
+  transition: var(--dk-transition) !important;
+}
+
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.08) !important;
+  border-color: rgba(252, 96, 18, 0.6) !important;
+  box-shadow: 0 0 0 3px rgba(252, 96, 18, 0.15) !important;
+  color: var(--dk-text-primary) !important;
+}
+
+.glass-input::placeholder {
+  color: var(--dk-text-muted) !important;
+}
+
+.glass-input option {
+  background: var(--dk-secondary);
+  color: var(--dk-text-primary);
+}
+
+/* Gradient border */
+.gradient-border {
+  position: relative;
+  border-radius: var(--dk-radius-md);
+  padding: 1px;
+  background: linear-gradient(135deg, rgba(252,96,18,0.6), rgba(20,63,117,0.6));
+}
+.gradient-border > * {
+  border-radius: calc(var(--dk-radius-md) - 1px);
+  background: var(--dk-surface);
+}
+
+/* Badge glass */
+.badge-glass {
+  background: rgba(252, 96, 18, 0.15);
+  border: 1px solid rgba(252, 96, 18, 0.3);
+  border-radius: var(--dk-radius-full);
+  padding: 6px 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--dk-cyan-light);
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
