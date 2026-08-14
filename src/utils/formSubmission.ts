@@ -110,6 +110,7 @@ export function getThankYouUrl(type: SubmissionType): string {
   return `${window.location.origin}/thank-you?type=${encodeURIComponent(type)}`;
 }
 
+<<<<<<< HEAD
 const SUBJECT_PREFIXES: Record<SubmissionType, string> = {
   application: 'New Apply Now Submission',
   consultation: 'New Consultation Request',
@@ -141,6 +142,8 @@ function setDynamicSubject(form: HTMLFormElement, type: SubmissionType): void {
   }
 }
 
+=======
+>>>>>>> e051d3d13ea73e5082b424ad6eaf28a089795608
 function isLocalDevelopment(): boolean {
   if (typeof window === 'undefined') return false;
   return ['localhost', '127.0.0.1', '[::1]'].includes(window.location.hostname);
@@ -197,8 +200,11 @@ export function handleFormSubmission(event: FormEvent<HTMLFormElement>, type: Su
   const form = event.currentTarget;
   rememberFormSubmission(form, type);
 
+<<<<<<< HEAD
   setDynamicSubject(form, type);
 
+=======
+>>>>>>> e051d3d13ea73e5082b424ad6eaf28a089795608
   const nextField = form.elements.namedItem('_next');
   if (nextField instanceof HTMLInputElement) {
     nextField.value = getThankYouUrl(type);

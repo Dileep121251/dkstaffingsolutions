@@ -106,7 +106,10 @@ export default function BookConsultation() {
                   onSubmit={(event) => handleFormSubmission(event, 'consultation')}
                 >
                   <input type="hidden" name="_subject" value="New Consultation Request — DK IT Staffing" />
+<<<<<<< HEAD
                   <input type="hidden" name="_replyto" value="" />
+=======
+>>>>>>> e051d3d13ea73e5082b424ad6eaf28a089795608
                   <input type="hidden" name="_template" value="table" />
                   <input type="hidden" name="_captcha" value="false" />
                   <input type="hidden" name="_next" value={getThankYouUrl('consultation')} />
